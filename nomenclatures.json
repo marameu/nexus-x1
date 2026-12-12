@@ -1,0 +1,3234 @@
+{
+  "articles": {
+    "NX-000": {
+      "id": "NX-000",
+      "name": "NEXUS X1",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "NEXUS X1 : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "MAT-CU-W": {
+      "id": "MAT-CU-W",
+      "name": "Fil cuivre émaillé Ø 0,5 mm",
+      "make": false,
+      "unit": "m",
+      "cost": 1.8,
+      "lead": 1,
+      "stock": 200,
+      "receipts": 100,
+      "safety": 0,
+      "lot": 1,
+      "description": "Fil cuivre émaillé Ø 0,5 mm : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "MAT-CU-F": {
+      "id": "MAT-CU-F",
+      "name": "Feuille de cuivre 35 µm",
+      "make": false,
+      "unit": "m²",
+      "cost": 32,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Feuille de cuivre 35 µm : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-100": {
+      "id": "NX-100",
+      "name": "Tête et communication",
+      "make": true,
+      "unit": "u",
+      "cost": 300,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Tête et communication : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-100-01": {
+      "id": "NX-100-01",
+      "name": "Module audio",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module audio : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-100-02": {
+      "id": "NX-100-02",
+      "name": "Haut-parleur",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Haut-parleur : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-100-03": {
+      "id": "NX-100-03",
+      "name": "Transducteur",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Transducteur : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-100-04": {
+      "id": "NX-100-04",
+      "name": "Bobine mobile",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Bobine mobile : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-100-05": {
+      "id": "NX-100-05",
+      "name": "Enroulement",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Enroulement : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-100-B1": {
+      "id": "NX-100-B1",
+      "name": "Microphone",
+      "make": false,
+      "unit": "u",
+      "cost": 15,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Microphone : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-100-B2": {
+      "id": "NX-100-B2",
+      "name": "Carte audio",
+      "make": false,
+      "unit": "u",
+      "cost": 27,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Carte audio : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-100-B3": {
+      "id": "NX-100-B3",
+      "name": "Boîtier acoustique",
+      "make": false,
+      "unit": "u",
+      "cost": 39,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Boîtier acoustique : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-100-B4": {
+      "id": "NX-100-B4",
+      "name": "Coque tête",
+      "make": false,
+      "unit": "u",
+      "cost": 51,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Coque tête : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-100-B5": {
+      "id": "NX-100-B5",
+      "name": "Câble audio",
+      "make": false,
+      "unit": "u",
+      "cost": 63,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Câble audio : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-100-B6": {
+      "id": "NX-100-B6",
+      "name": "Membrane",
+      "make": false,
+      "unit": "u",
+      "cost": 75,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Membrane : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-200": {
+      "id": "NX-200",
+      "name": "Vision et perception",
+      "make": true,
+      "unit": "u",
+      "cost": 300,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Vision et perception : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-200-01": {
+      "id": "NX-200-01",
+      "name": "Module caméra",
+      "make": false,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module caméra : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-200-02": {
+      "id": "NX-200-02",
+      "name": "Ensemble optique",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Ensemble optique : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-200-03": {
+      "id": "NX-200-03",
+      "name": "Objectif",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Objectif : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-200-04": {
+      "id": "NX-200-04",
+      "name": "Groupe optique",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Groupe optique : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-200-05": {
+      "id": "NX-200-05",
+      "name": "Lentille",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Lentille : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-200-06": {
+      "id": "NX-200-06",
+      "name": "Ébauche de verre optique",
+      "make": false,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Ébauche de verre optique : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-200-B1": {
+      "id": "NX-200-B1",
+      "name": "Capteur image",
+      "make": false,
+      "unit": "u",
+      "cost": 15,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Capteur image : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-200-B2": {
+      "id": "NX-200-B2",
+      "name": "Carte caméra",
+      "make": false,
+      "unit": "u",
+      "cost": 27,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Carte caméra : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-200-B3": {
+      "id": "NX-200-B3",
+      "name": "Capteur de profondeur",
+      "make": false,
+      "unit": "u",
+      "cost": 39,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Capteur de profondeur : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-200-B4": {
+      "id": "NX-200-B4",
+      "name": "Support optique",
+      "make": false,
+      "unit": "u",
+      "cost": 51,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Support optique : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-200-B5": {
+      "id": "NX-200-B5",
+      "name": "Câble données caméra",
+      "make": false,
+      "unit": "u",
+      "cost": 63,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Câble données caméra : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-300": {
+      "id": "NX-300",
+      "name": "Bras et articulations",
+      "make": true,
+      "unit": "u",
+      "cost": 300,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Bras et articulations : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-300-01": {
+      "id": "NX-300-01",
+      "name": "Module du coude",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module du coude : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-300-02": {
+      "id": "NX-300-02",
+      "name": "Actionneur",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Actionneur : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-300-03": {
+      "id": "NX-300-03",
+      "name": "Moteur électrique",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Moteur électrique : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-300-04": {
+      "id": "NX-300-04",
+      "name": "Stator",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Stator : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-300-05": {
+      "id": "NX-300-05",
+      "name": "Bobinage",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Bobinage : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-300-B1": {
+      "id": "NX-300-B1",
+      "name": "Module épaule",
+      "make": false,
+      "unit": "u",
+      "cost": 15,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module épaule : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-300-B2": {
+      "id": "NX-300-B2",
+      "name": "Module poignet",
+      "make": false,
+      "unit": "u",
+      "cost": 27,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module poignet : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-300-B3": {
+      "id": "NX-300-B3",
+      "name": "Réducteur coude",
+      "make": false,
+      "unit": "u",
+      "cost": 39,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Réducteur coude : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-300-B4": {
+      "id": "NX-300-B4",
+      "name": "Rotor coude",
+      "make": false,
+      "unit": "u",
+      "cost": 51,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Rotor coude : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-300-B5": {
+      "id": "NX-300-B5",
+      "name": "Capteur coude",
+      "make": false,
+      "unit": "u",
+      "cost": 63,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Capteur coude : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-300-B6": {
+      "id": "NX-300-B6",
+      "name": "Structure bras",
+      "make": false,
+      "unit": "u",
+      "cost": 75,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Structure bras : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-400": {
+      "id": "NX-400",
+      "name": "Mains et doigts",
+      "make": true,
+      "unit": "u",
+      "cost": 300,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Mains et doigts : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-400-01": {
+      "id": "NX-400-01",
+      "name": "Doigt",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Doigt : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-400-02": {
+      "id": "NX-400-02",
+      "name": "Articulation",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Articulation : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-400-03": {
+      "id": "NX-400-03",
+      "name": "Transmission",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Transmission : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-400-04": {
+      "id": "NX-400-04",
+      "name": "Roulement",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Roulement : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-400-05": {
+      "id": "NX-400-05",
+      "name": "Bague intérieure",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Bague intérieure : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-400-06": {
+      "id": "NX-400-06",
+      "name": "Ébauche acier bague Ø 4 mm",
+      "make": false,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Ébauche acier bague Ø 4 mm : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-400-B1": {
+      "id": "NX-400-B1",
+      "name": "Paume",
+      "make": false,
+      "unit": "u",
+      "cost": 15,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Paume : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-400-B2": {
+      "id": "NX-400-B2",
+      "name": "Phalange",
+      "make": false,
+      "unit": "u",
+      "cost": 27,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Phalange : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-400-B3": {
+      "id": "NX-400-B3",
+      "name": "Capteur tactile",
+      "make": false,
+      "unit": "u",
+      "cost": 39,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Capteur tactile : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-400-B4": {
+      "id": "NX-400-B4",
+      "name": "Micro-actionneur",
+      "make": false,
+      "unit": "u",
+      "cost": 51,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Micro-actionneur : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-400-B5": {
+      "id": "NX-400-B5",
+      "name": "Axe doigt",
+      "make": false,
+      "unit": "u",
+      "cost": 63,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Axe doigt : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-400-B6": {
+      "id": "NX-400-B6",
+      "name": "Billes roulement",
+      "make": false,
+      "unit": "u",
+      "cost": 75,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Billes roulement : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-400-B7": {
+      "id": "NX-400-B7",
+      "name": "Carte main",
+      "make": false,
+      "unit": "u",
+      "cost": 87,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Carte main : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-500": {
+      "id": "NX-500",
+      "name": "Jambes et locomotion",
+      "make": true,
+      "unit": "u",
+      "cost": 300,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Jambes et locomotion : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-500-01": {
+      "id": "NX-500-01",
+      "name": "Module genou",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module genou : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-500-02": {
+      "id": "NX-500-02",
+      "name": "Actionneur genou",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Actionneur genou : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-500-03": {
+      "id": "NX-500-03",
+      "name": "Réducteur",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Réducteur : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-500-04": {
+      "id": "NX-500-04",
+      "name": "Train d’engrenages",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Train d’engrenages : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-500-05": {
+      "id": "NX-500-05",
+      "name": "Pignon",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Pignon : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-500-06": {
+      "id": "NX-500-06",
+      "name": "Ébauche acier pignon Ø 20 mm",
+      "make": false,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Ébauche acier pignon Ø 20 mm : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-500-B1": {
+      "id": "NX-500-B1",
+      "name": "Module hanche",
+      "make": false,
+      "unit": "u",
+      "cost": 15,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module hanche : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-500-B2": {
+      "id": "NX-500-B2",
+      "name": "Module cheville",
+      "make": false,
+      "unit": "u",
+      "cost": 27,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module cheville : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-500-B3": {
+      "id": "NX-500-B3",
+      "name": "Moteur genou",
+      "make": false,
+      "unit": "u",
+      "cost": 39,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Moteur genou : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-500-B4": {
+      "id": "NX-500-B4",
+      "name": "Capteur position jambe",
+      "make": false,
+      "unit": "u",
+      "cost": 51,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Capteur position jambe : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-500-B5": {
+      "id": "NX-500-B5",
+      "name": "Structure jambe",
+      "make": false,
+      "unit": "u",
+      "cost": 63,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Structure jambe : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-600": {
+      "id": "NX-600",
+      "name": "Batterie et alimentation",
+      "make": true,
+      "unit": "u",
+      "cost": 300,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Batterie et alimentation : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-600-01": {
+      "id": "NX-600-01",
+      "name": "Pack batterie",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Pack batterie : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-600-02": {
+      "id": "NX-600-02",
+      "name": "Module batterie",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module batterie : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-600-03": {
+      "id": "NX-600-03",
+      "name": "Cellule",
+      "make": false,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Cellule : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-600-04": {
+      "id": "NX-600-04",
+      "name": "Ensemble anode",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Ensemble anode : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-600-05": {
+      "id": "NX-600-05",
+      "name": "Collecteur",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Collecteur : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-600-B1": {
+      "id": "NX-600-B1",
+      "name": "BMS",
+      "make": false,
+      "unit": "u",
+      "cost": 15,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "BMS : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-600-B2": {
+      "id": "NX-600-B2",
+      "name": "Convertisseur DC",
+      "make": false,
+      "unit": "u",
+      "cost": 27,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Convertisseur DC : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-600-B3": {
+      "id": "NX-600-B3",
+      "name": "Boîtier batterie",
+      "make": false,
+      "unit": "u",
+      "cost": 39,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Boîtier batterie : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-600-B4": {
+      "id": "NX-600-B4",
+      "name": "Protection électrique",
+      "make": false,
+      "unit": "u",
+      "cost": 51,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Protection électrique : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-600-B5": {
+      "id": "NX-600-B5",
+      "name": "Connecteur puissance",
+      "make": false,
+      "unit": "u",
+      "cost": 63,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Connecteur puissance : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-700": {
+      "id": "NX-700",
+      "name": "Informatique embarquée",
+      "make": true,
+      "unit": "u",
+      "cost": 300,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Informatique embarquée : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-700-01": {
+      "id": "NX-700-01",
+      "name": "Calculateur",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Calculateur : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-700-02": {
+      "id": "NX-700-02",
+      "name": "Carte principale",
+      "make": false,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Carte principale : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-700-03": {
+      "id": "NX-700-03",
+      "name": "Circuit imprimé",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Circuit imprimé : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-700-04": {
+      "id": "NX-700-04",
+      "name": "Stratifié cuivré",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Stratifié cuivré : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-700-05": {
+      "id": "NX-700-05",
+      "name": "Couche conductrice",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Couche conductrice : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-700-B1": {
+      "id": "NX-700-B1",
+      "name": "Processeur",
+      "make": false,
+      "unit": "u",
+      "cost": 15,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Processeur : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-700-B2": {
+      "id": "NX-700-B2",
+      "name": "Mémoire",
+      "make": false,
+      "unit": "u",
+      "cost": 27,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Mémoire : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-700-B3": {
+      "id": "NX-700-B3",
+      "name": "Stockage SSD",
+      "make": false,
+      "unit": "u",
+      "cost": 39,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Stockage SSD : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-700-B4": {
+      "id": "NX-700-B4",
+      "name": "Module communication",
+      "make": false,
+      "unit": "u",
+      "cost": 51,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module communication : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-700-B5": {
+      "id": "NX-700-B5",
+      "name": "Boîtier calculateur",
+      "make": false,
+      "unit": "u",
+      "cost": 63,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Boîtier calculateur : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-700-B6": {
+      "id": "NX-700-B6",
+      "name": "Connecteur données",
+      "make": false,
+      "unit": "u",
+      "cost": 75,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Connecteur données : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-800": {
+      "id": "NX-800",
+      "name": "Structure mécanique",
+      "make": true,
+      "unit": "u",
+      "cost": 300,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Structure mécanique : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-800-01": {
+      "id": "NX-800-01",
+      "name": "Torse",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Torse : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-800-02": {
+      "id": "NX-800-02",
+      "name": "Châssis",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Châssis : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-800-03": {
+      "id": "NX-800-03",
+      "name": "Cadre porteur",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Cadre porteur : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-800-04": {
+      "id": "NX-800-04",
+      "name": "Traverse",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Traverse : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-800-05": {
+      "id": "NX-800-05",
+      "name": "Profilé usiné",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Profilé usiné : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-800-06": {
+      "id": "NX-800-06",
+      "name": "Ébauche en aluminium",
+      "make": false,
+      "unit": "kg",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Ébauche en aluminium : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-800-B1": {
+      "id": "NX-800-B1",
+      "name": "Structure bassin",
+      "make": false,
+      "unit": "u",
+      "cost": 15,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Structure bassin : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-800-B2": {
+      "id": "NX-800-B2",
+      "name": "Coque torse",
+      "make": false,
+      "unit": "u",
+      "cost": 27,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Coque torse : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-800-B3": {
+      "id": "NX-800-B3",
+      "name": "Platine fixation",
+      "make": false,
+      "unit": "u",
+      "cost": 39,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Platine fixation : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-800-B4": {
+      "id": "NX-800-B4",
+      "name": "Vis torse M6",
+      "make": false,
+      "unit": "u",
+      "cost": 51,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Vis torse M6 : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-900": {
+      "id": "NX-900",
+      "name": "Refroidissement",
+      "make": true,
+      "unit": "u",
+      "cost": 300,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Refroidissement : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-900-01": {
+      "id": "NX-900-01",
+      "name": "Circuit thermique",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Circuit thermique : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-900-02": {
+      "id": "NX-900-02",
+      "name": "Module ventilation",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module ventilation : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-900-03": {
+      "id": "NX-900-03",
+      "name": "Ventilateur",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Ventilateur : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-900-04": {
+      "id": "NX-900-04",
+      "name": "Moteur ventilation",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Moteur ventilation : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-900-05": {
+      "id": "NX-900-05",
+      "name": "Bobinage ventilation",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Bobinage ventilation : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-900-B1": {
+      "id": "NX-900-B1",
+      "name": "Capteur température",
+      "make": false,
+      "unit": "u",
+      "cost": 15,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Capteur température : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-900-B2": {
+      "id": "NX-900-B2",
+      "name": "Dissipateur",
+      "make": false,
+      "unit": "u",
+      "cost": 27,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Dissipateur : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-900-B3": {
+      "id": "NX-900-B3",
+      "name": "Pales ventilation",
+      "make": false,
+      "unit": "u",
+      "cost": 39,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Pales ventilation : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-900-B4": {
+      "id": "NX-900-B4",
+      "name": "Contrôleur thermique",
+      "make": false,
+      "unit": "u",
+      "cost": 51,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Contrôleur thermique : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-1000": {
+      "id": "NX-1000",
+      "name": "Équilibre et stabilisation",
+      "make": true,
+      "unit": "u",
+      "cost": 300,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Équilibre et stabilisation : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-1000-01": {
+      "id": "NX-1000-01",
+      "name": "Module inertiel",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Module inertiel : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-1000-02": {
+      "id": "NX-1000-02",
+      "name": "Carte inertielle",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Carte inertielle : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-1000-03": {
+      "id": "NX-1000-03",
+      "name": "Accéléromètre",
+      "make": false,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Accéléromètre : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-1000-04": {
+      "id": "NX-1000-04",
+      "name": "Puce MEMS",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Puce MEMS : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-1000-05": {
+      "id": "NX-1000-05",
+      "name": "Microstructure",
+      "make": true,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Microstructure : référence pédagogique fictive du NEXUS X1. Transformation ou assemblage interne."
+    },
+    "NX-1000-06": {
+      "id": "NX-1000-06",
+      "name": "Substrat de silicium",
+      "make": false,
+      "unit": "u",
+      "cost": 25,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Substrat de silicium : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-1000-B1": {
+      "id": "NX-1000-B1",
+      "name": "Gyroscope",
+      "make": false,
+      "unit": "u",
+      "cost": 15,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Gyroscope : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-1000-B2": {
+      "id": "NX-1000-B2",
+      "name": "Capteur force pied",
+      "make": false,
+      "unit": "u",
+      "cost": 27,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Capteur force pied : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-1000-B3": {
+      "id": "NX-1000-B3",
+      "name": "Support inertiel",
+      "make": false,
+      "unit": "u",
+      "cost": 39,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Support inertiel : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    },
+    "NX-1000-B4": {
+      "id": "NX-1000-B4",
+      "name": "Contrôleur stabilisation",
+      "make": false,
+      "unit": "u",
+      "cost": 51,
+      "lead": 1,
+      "stock": 0,
+      "receipts": 0,
+      "safety": 0,
+      "lot": 1,
+      "description": "Contrôleur stabilisation : référence pédagogique fictive du NEXUS X1. Approvisionnement externe ; sous-structure descriptive uniquement."
+    }
+  },
+  "links": [
+    {
+      "parent": "NX-000",
+      "child": "NX-100",
+      "qty": 1
+    },
+    {
+      "parent": "NX-100",
+      "child": "NX-100-01",
+      "qty": 1
+    },
+    {
+      "parent": "NX-100-01",
+      "child": "NX-100-02",
+      "qty": 1
+    },
+    {
+      "parent": "NX-100-02",
+      "child": "NX-100-03",
+      "qty": 1
+    },
+    {
+      "parent": "NX-100-03",
+      "child": "NX-100-04",
+      "qty": 1
+    },
+    {
+      "parent": "NX-100-04",
+      "child": "NX-100-05",
+      "qty": 1
+    },
+    {
+      "parent": "NX-100-05",
+      "child": "MAT-CU-W",
+      "qty": 2
+    },
+    {
+      "parent": "NX-100",
+      "child": "NX-100-B1",
+      "qty": 2
+    },
+    {
+      "parent": "NX-100",
+      "child": "NX-100-B2",
+      "qty": 1
+    },
+    {
+      "parent": "NX-100",
+      "child": "NX-100-B3",
+      "qty": 1
+    },
+    {
+      "parent": "NX-100-01",
+      "child": "NX-100-B4",
+      "qty": 1
+    },
+    {
+      "parent": "NX-100-01",
+      "child": "NX-100-B5",
+      "qty": 2
+    },
+    {
+      "parent": "NX-100-01",
+      "child": "NX-100-B6",
+      "qty": 1
+    },
+    {
+      "parent": "NX-000",
+      "child": "NX-200",
+      "qty": 1
+    },
+    {
+      "parent": "NX-200",
+      "child": "NX-200-01",
+      "qty": 1
+    },
+    {
+      "parent": "NX-200-01",
+      "child": "NX-200-02",
+      "qty": 1
+    },
+    {
+      "parent": "NX-200-02",
+      "child": "NX-200-03",
+      "qty": 1
+    },
+    {
+      "parent": "NX-200-03",
+      "child": "NX-200-04",
+      "qty": 1
+    },
+    {
+      "parent": "NX-200-04",
+      "child": "NX-200-05",
+      "qty": 1
+    },
+    {
+      "parent": "NX-200-05",
+      "child": "NX-200-06",
+      "qty": 1
+    },
+    {
+      "parent": "NX-200",
+      "child": "NX-200-B1",
+      "qty": 2
+    },
+    {
+      "parent": "NX-200",
+      "child": "NX-200-B2",
+      "qty": 1
+    },
+    {
+      "parent": "NX-200",
+      "child": "NX-200-B3",
+      "qty": 1
+    },
+    {
+      "parent": "NX-200-01",
+      "child": "NX-200-B4",
+      "qty": 2
+    },
+    {
+      "parent": "NX-200-01",
+      "child": "NX-200-B5",
+      "qty": 2
+    },
+    {
+      "parent": "NX-000",
+      "child": "NX-300",
+      "qty": 2
+    },
+    {
+      "parent": "NX-300",
+      "child": "NX-300-01",
+      "qty": 1
+    },
+    {
+      "parent": "NX-300-01",
+      "child": "NX-300-02",
+      "qty": 1
+    },
+    {
+      "parent": "NX-300-02",
+      "child": "NX-300-03",
+      "qty": 1
+    },
+    {
+      "parent": "NX-300-03",
+      "child": "NX-300-04",
+      "qty": 1
+    },
+    {
+      "parent": "NX-300-04",
+      "child": "NX-300-05",
+      "qty": 3
+    },
+    {
+      "parent": "NX-300-05",
+      "child": "MAT-CU-W",
+      "qty": 5
+    },
+    {
+      "parent": "NX-300",
+      "child": "NX-300-B1",
+      "qty": 1
+    },
+    {
+      "parent": "NX-300",
+      "child": "NX-300-B2",
+      "qty": 1
+    },
+    {
+      "parent": "NX-300",
+      "child": "NX-300-B3",
+      "qty": 1
+    },
+    {
+      "parent": "NX-300-01",
+      "child": "NX-300-B4",
+      "qty": 1
+    },
+    {
+      "parent": "NX-300-01",
+      "child": "NX-300-B5",
+      "qty": 1
+    },
+    {
+      "parent": "NX-300-01",
+      "child": "NX-300-B6",
+      "qty": 1
+    },
+    {
+      "parent": "NX-000",
+      "child": "NX-400",
+      "qty": 2
+    },
+    {
+      "parent": "NX-400",
+      "child": "NX-400-01",
+      "qty": 5
+    },
+    {
+      "parent": "NX-400-01",
+      "child": "NX-400-02",
+      "qty": 3
+    },
+    {
+      "parent": "NX-400-02",
+      "child": "NX-400-03",
+      "qty": 1
+    },
+    {
+      "parent": "NX-400-03",
+      "child": "NX-400-04",
+      "qty": 1
+    },
+    {
+      "parent": "NX-400-04",
+      "child": "NX-400-05",
+      "qty": 1
+    },
+    {
+      "parent": "NX-400-05",
+      "child": "NX-400-06",
+      "qty": 1
+    },
+    {
+      "parent": "NX-400",
+      "child": "NX-400-B1",
+      "qty": 1
+    },
+    {
+      "parent": "NX-400",
+      "child": "NX-400-B2",
+      "qty": 15
+    },
+    {
+      "parent": "NX-400",
+      "child": "NX-400-B3",
+      "qty": 5
+    },
+    {
+      "parent": "NX-400-01",
+      "child": "NX-400-B4",
+      "qty": 5
+    },
+    {
+      "parent": "NX-400-01",
+      "child": "NX-400-B5",
+      "qty": 15
+    },
+    {
+      "parent": "NX-400-01",
+      "child": "NX-400-B6",
+      "qty": 8
+    },
+    {
+      "parent": "NX-400-01",
+      "child": "NX-400-B7",
+      "qty": 1
+    },
+    {
+      "parent": "NX-000",
+      "child": "NX-500",
+      "qty": 2
+    },
+    {
+      "parent": "NX-500",
+      "child": "NX-500-01",
+      "qty": 1
+    },
+    {
+      "parent": "NX-500-01",
+      "child": "NX-500-02",
+      "qty": 1
+    },
+    {
+      "parent": "NX-500-02",
+      "child": "NX-500-03",
+      "qty": 1
+    },
+    {
+      "parent": "NX-500-03",
+      "child": "NX-500-04",
+      "qty": 1
+    },
+    {
+      "parent": "NX-500-04",
+      "child": "NX-500-05",
+      "qty": 1
+    },
+    {
+      "parent": "NX-500-05",
+      "child": "NX-500-06",
+      "qty": 1
+    },
+    {
+      "parent": "NX-500",
+      "child": "NX-500-B1",
+      "qty": 1
+    },
+    {
+      "parent": "NX-500",
+      "child": "NX-500-B2",
+      "qty": 1
+    },
+    {
+      "parent": "NX-500",
+      "child": "NX-500-B3",
+      "qty": 1
+    },
+    {
+      "parent": "NX-500-01",
+      "child": "NX-500-B4",
+      "qty": 2
+    },
+    {
+      "parent": "NX-500-01",
+      "child": "NX-500-B5",
+      "qty": 1
+    },
+    {
+      "parent": "NX-000",
+      "child": "NX-600",
+      "qty": 1
+    },
+    {
+      "parent": "NX-600",
+      "child": "NX-600-01",
+      "qty": 1
+    },
+    {
+      "parent": "NX-600-01",
+      "child": "NX-600-02",
+      "qty": 4
+    },
+    {
+      "parent": "NX-600-02",
+      "child": "NX-600-03",
+      "qty": 12
+    },
+    {
+      "parent": "NX-600-03",
+      "child": "NX-600-04",
+      "qty": 1
+    },
+    {
+      "parent": "NX-600-04",
+      "child": "NX-600-05",
+      "qty": 1
+    },
+    {
+      "parent": "NX-600-05",
+      "child": "MAT-CU-F",
+      "qty": 0.02
+    },
+    {
+      "parent": "NX-600",
+      "child": "NX-600-B1",
+      "qty": 1
+    },
+    {
+      "parent": "NX-600",
+      "child": "NX-600-B2",
+      "qty": 1
+    },
+    {
+      "parent": "NX-600",
+      "child": "NX-600-B3",
+      "qty": 1
+    },
+    {
+      "parent": "NX-600-01",
+      "child": "NX-600-B4",
+      "qty": 1
+    },
+    {
+      "parent": "NX-600-01",
+      "child": "NX-600-B5",
+      "qty": 2
+    },
+    {
+      "parent": "NX-000",
+      "child": "NX-700",
+      "qty": 1
+    },
+    {
+      "parent": "NX-700",
+      "child": "NX-700-01",
+      "qty": 1
+    },
+    {
+      "parent": "NX-700-01",
+      "child": "NX-700-02",
+      "qty": 1
+    },
+    {
+      "parent": "NX-700-02",
+      "child": "NX-700-03",
+      "qty": 1
+    },
+    {
+      "parent": "NX-700-03",
+      "child": "NX-700-04",
+      "qty": 1
+    },
+    {
+      "parent": "NX-700-04",
+      "child": "NX-700-05",
+      "qty": 1
+    },
+    {
+      "parent": "NX-700-05",
+      "child": "MAT-CU-F",
+      "qty": 0.02
+    },
+    {
+      "parent": "NX-700",
+      "child": "NX-700-B1",
+      "qty": 1
+    },
+    {
+      "parent": "NX-700",
+      "child": "NX-700-B2",
+      "qty": 2
+    },
+    {
+      "parent": "NX-700",
+      "child": "NX-700-B3",
+      "qty": 1
+    },
+    {
+      "parent": "NX-700-01",
+      "child": "NX-700-B4",
+      "qty": 1
+    },
+    {
+      "parent": "NX-700-01",
+      "child": "NX-700-B5",
+      "qty": 1
+    },
+    {
+      "parent": "NX-700-01",
+      "child": "NX-700-B6",
+      "qty": 4
+    },
+    {
+      "parent": "NX-000",
+      "child": "NX-800",
+      "qty": 1
+    },
+    {
+      "parent": "NX-800",
+      "child": "NX-800-01",
+      "qty": 1
+    },
+    {
+      "parent": "NX-800-01",
+      "child": "NX-800-02",
+      "qty": 1
+    },
+    {
+      "parent": "NX-800-02",
+      "child": "NX-800-03",
+      "qty": 1
+    },
+    {
+      "parent": "NX-800-03",
+      "child": "NX-800-04",
+      "qty": 1
+    },
+    {
+      "parent": "NX-800-04",
+      "child": "NX-800-05",
+      "qty": 1
+    },
+    {
+      "parent": "NX-800-05",
+      "child": "NX-800-06",
+      "qty": 1
+    },
+    {
+      "parent": "NX-800",
+      "child": "NX-800-B1",
+      "qty": 1
+    },
+    {
+      "parent": "NX-800",
+      "child": "NX-800-B2",
+      "qty": 1
+    },
+    {
+      "parent": "NX-800",
+      "child": "NX-800-B3",
+      "qty": 4
+    },
+    {
+      "parent": "NX-800-01",
+      "child": "NX-800-B4",
+      "qty": 24
+    },
+    {
+      "parent": "NX-000",
+      "child": "NX-900",
+      "qty": 1
+    },
+    {
+      "parent": "NX-900",
+      "child": "NX-900-01",
+      "qty": 1
+    },
+    {
+      "parent": "NX-900-01",
+      "child": "NX-900-02",
+      "qty": 1
+    },
+    {
+      "parent": "NX-900-02",
+      "child": "NX-900-03",
+      "qty": 1
+    },
+    {
+      "parent": "NX-900-03",
+      "child": "NX-900-04",
+      "qty": 1
+    },
+    {
+      "parent": "NX-900-04",
+      "child": "NX-900-05",
+      "qty": 1
+    },
+    {
+      "parent": "NX-900-05",
+      "child": "MAT-CU-W",
+      "qty": 3
+    },
+    {
+      "parent": "NX-900",
+      "child": "NX-900-B1",
+      "qty": 3
+    },
+    {
+      "parent": "NX-900",
+      "child": "NX-900-B2",
+      "qty": 2
+    },
+    {
+      "parent": "NX-900",
+      "child": "NX-900-B3",
+      "qty": 1
+    },
+    {
+      "parent": "NX-900-01",
+      "child": "NX-900-B4",
+      "qty": 1
+    },
+    {
+      "parent": "NX-000",
+      "child": "NX-1000",
+      "qty": 1
+    },
+    {
+      "parent": "NX-1000",
+      "child": "NX-1000-01",
+      "qty": 1
+    },
+    {
+      "parent": "NX-1000-01",
+      "child": "NX-1000-02",
+      "qty": 1
+    },
+    {
+      "parent": "NX-1000-02",
+      "child": "NX-1000-03",
+      "qty": 1
+    },
+    {
+      "parent": "NX-1000-03",
+      "child": "NX-1000-04",
+      "qty": 1
+    },
+    {
+      "parent": "NX-1000-04",
+      "child": "NX-1000-05",
+      "qty": 1
+    },
+    {
+      "parent": "NX-1000-05",
+      "child": "NX-1000-06",
+      "qty": 1
+    },
+    {
+      "parent": "NX-1000",
+      "child": "NX-1000-B1",
+      "qty": 1
+    },
+    {
+      "parent": "NX-1000",
+      "child": "NX-1000-B2",
+      "qty": 2
+    },
+    {
+      "parent": "NX-1000",
+      "child": "NX-1000-B3",
+      "qty": 1
+    },
+    {
+      "parent": "NX-1000-01",
+      "child": "NX-1000-B4",
+      "qty": 1
+    }
+  ],
+  "occurrences": [
+    {
+      "key": "0",
+      "id": "NX-000",
+      "parent": null,
+      "level": 0,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.0",
+      "id": "NX-100",
+      "parent": "NX-000",
+      "level": 1,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.0.0",
+      "id": "NX-100-01",
+      "parent": "NX-100",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.0.0.0",
+      "id": "NX-100-02",
+      "parent": "NX-100-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.0.0.0.0",
+      "id": "NX-100-03",
+      "parent": "NX-100-02",
+      "level": 4,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.0.0.0.0.0",
+      "id": "NX-100-04",
+      "parent": "NX-100-03",
+      "level": 5,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.0.0.0.0.0.0",
+      "id": "NX-100-05",
+      "parent": "NX-100-04",
+      "level": 6,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.0.0.0.0.0.0.0",
+      "id": "MAT-CU-W",
+      "parent": "NX-100-05",
+      "level": 7,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.0.0.1",
+      "id": "NX-100-B4",
+      "parent": "NX-100-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.0.0.2",
+      "id": "NX-100-B5",
+      "parent": "NX-100-01",
+      "level": 3,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.0.0.3",
+      "id": "NX-100-B6",
+      "parent": "NX-100-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.0.1",
+      "id": "NX-100-B1",
+      "parent": "NX-100",
+      "level": 2,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.0.2",
+      "id": "NX-100-B2",
+      "parent": "NX-100",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.0.3",
+      "id": "NX-100-B3",
+      "parent": "NX-100",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.1",
+      "id": "NX-200",
+      "parent": "NX-000",
+      "level": 1,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.1.0",
+      "id": "NX-200-01",
+      "parent": "NX-200",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.1.0.0",
+      "id": "NX-200-02",
+      "parent": "NX-200-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.1.0.0.0",
+      "id": "NX-200-03",
+      "parent": "NX-200-02",
+      "level": 4,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.1.0.0.0.0",
+      "id": "NX-200-04",
+      "parent": "NX-200-03",
+      "level": 5,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.1.0.0.0.0.0",
+      "id": "NX-200-05",
+      "parent": "NX-200-04",
+      "level": 6,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.1.0.0.0.0.0.0",
+      "id": "NX-200-06",
+      "parent": "NX-200-05",
+      "level": 7,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.1.0.1",
+      "id": "NX-200-B4",
+      "parent": "NX-200-01",
+      "level": 3,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.1.0.2",
+      "id": "NX-200-B5",
+      "parent": "NX-200-01",
+      "level": 3,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.1.1",
+      "id": "NX-200-B1",
+      "parent": "NX-200",
+      "level": 2,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.1.2",
+      "id": "NX-200-B2",
+      "parent": "NX-200",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.1.3",
+      "id": "NX-200-B3",
+      "parent": "NX-200",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.2",
+      "id": "NX-300",
+      "parent": "NX-000",
+      "level": 1,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.2.0",
+      "id": "NX-300-01",
+      "parent": "NX-300",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.2.0.0",
+      "id": "NX-300-02",
+      "parent": "NX-300-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.2.0.0.0",
+      "id": "NX-300-03",
+      "parent": "NX-300-02",
+      "level": 4,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.2.0.0.0.0",
+      "id": "NX-300-04",
+      "parent": "NX-300-03",
+      "level": 5,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.2.0.0.0.0.0",
+      "id": "NX-300-05",
+      "parent": "NX-300-04",
+      "level": 6,
+      "qty": 3,
+      "cumulative": 6
+    },
+    {
+      "key": "0.2.0.0.0.0.0.0",
+      "id": "MAT-CU-W",
+      "parent": "NX-300-05",
+      "level": 7,
+      "qty": 5,
+      "cumulative": 30
+    },
+    {
+      "key": "0.2.0.1",
+      "id": "NX-300-B4",
+      "parent": "NX-300-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.2.0.2",
+      "id": "NX-300-B5",
+      "parent": "NX-300-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.2.0.3",
+      "id": "NX-300-B6",
+      "parent": "NX-300-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.2.1",
+      "id": "NX-300-B1",
+      "parent": "NX-300",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.2.2",
+      "id": "NX-300-B2",
+      "parent": "NX-300",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.2.3",
+      "id": "NX-300-B3",
+      "parent": "NX-300",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.3",
+      "id": "NX-400",
+      "parent": "NX-000",
+      "level": 1,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.3.0",
+      "id": "NX-400-01",
+      "parent": "NX-400",
+      "level": 2,
+      "qty": 5,
+      "cumulative": 10
+    },
+    {
+      "key": "0.3.0.0",
+      "id": "NX-400-02",
+      "parent": "NX-400-01",
+      "level": 3,
+      "qty": 3,
+      "cumulative": 30
+    },
+    {
+      "key": "0.3.0.0.0",
+      "id": "NX-400-03",
+      "parent": "NX-400-02",
+      "level": 4,
+      "qty": 1,
+      "cumulative": 30
+    },
+    {
+      "key": "0.3.0.0.0.0",
+      "id": "NX-400-04",
+      "parent": "NX-400-03",
+      "level": 5,
+      "qty": 1,
+      "cumulative": 30
+    },
+    {
+      "key": "0.3.0.0.0.0.0",
+      "id": "NX-400-05",
+      "parent": "NX-400-04",
+      "level": 6,
+      "qty": 1,
+      "cumulative": 30
+    },
+    {
+      "key": "0.3.0.0.0.0.0.0",
+      "id": "NX-400-06",
+      "parent": "NX-400-05",
+      "level": 7,
+      "qty": 1,
+      "cumulative": 30
+    },
+    {
+      "key": "0.3.0.1",
+      "id": "NX-400-B4",
+      "parent": "NX-400-01",
+      "level": 3,
+      "qty": 5,
+      "cumulative": 50
+    },
+    {
+      "key": "0.3.0.2",
+      "id": "NX-400-B5",
+      "parent": "NX-400-01",
+      "level": 3,
+      "qty": 15,
+      "cumulative": 150
+    },
+    {
+      "key": "0.3.0.3",
+      "id": "NX-400-B6",
+      "parent": "NX-400-01",
+      "level": 3,
+      "qty": 8,
+      "cumulative": 80
+    },
+    {
+      "key": "0.3.0.4",
+      "id": "NX-400-B7",
+      "parent": "NX-400-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 10
+    },
+    {
+      "key": "0.3.1",
+      "id": "NX-400-B1",
+      "parent": "NX-400",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.3.2",
+      "id": "NX-400-B2",
+      "parent": "NX-400",
+      "level": 2,
+      "qty": 15,
+      "cumulative": 30
+    },
+    {
+      "key": "0.3.3",
+      "id": "NX-400-B3",
+      "parent": "NX-400",
+      "level": 2,
+      "qty": 5,
+      "cumulative": 10
+    },
+    {
+      "key": "0.4",
+      "id": "NX-500",
+      "parent": "NX-000",
+      "level": 1,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.4.0",
+      "id": "NX-500-01",
+      "parent": "NX-500",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.4.0.0",
+      "id": "NX-500-02",
+      "parent": "NX-500-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.4.0.0.0",
+      "id": "NX-500-03",
+      "parent": "NX-500-02",
+      "level": 4,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.4.0.0.0.0",
+      "id": "NX-500-04",
+      "parent": "NX-500-03",
+      "level": 5,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.4.0.0.0.0.0",
+      "id": "NX-500-05",
+      "parent": "NX-500-04",
+      "level": 6,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.4.0.0.0.0.0.0",
+      "id": "NX-500-06",
+      "parent": "NX-500-05",
+      "level": 7,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.4.0.1",
+      "id": "NX-500-B4",
+      "parent": "NX-500-01",
+      "level": 3,
+      "qty": 2,
+      "cumulative": 4
+    },
+    {
+      "key": "0.4.0.2",
+      "id": "NX-500-B5",
+      "parent": "NX-500-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.4.1",
+      "id": "NX-500-B1",
+      "parent": "NX-500",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.4.2",
+      "id": "NX-500-B2",
+      "parent": "NX-500",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.4.3",
+      "id": "NX-500-B3",
+      "parent": "NX-500",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 2
+    },
+    {
+      "key": "0.5",
+      "id": "NX-600",
+      "parent": "NX-000",
+      "level": 1,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.5.0",
+      "id": "NX-600-01",
+      "parent": "NX-600",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.5.0.0",
+      "id": "NX-600-02",
+      "parent": "NX-600-01",
+      "level": 3,
+      "qty": 4,
+      "cumulative": 4
+    },
+    {
+      "key": "0.5.0.0.0",
+      "id": "NX-600-03",
+      "parent": "NX-600-02",
+      "level": 4,
+      "qty": 12,
+      "cumulative": 48
+    },
+    {
+      "key": "0.5.0.0.0.0",
+      "id": "NX-600-04",
+      "parent": "NX-600-03",
+      "level": 5,
+      "qty": 1,
+      "cumulative": 48
+    },
+    {
+      "key": "0.5.0.0.0.0.0",
+      "id": "NX-600-05",
+      "parent": "NX-600-04",
+      "level": 6,
+      "qty": 1,
+      "cumulative": 48
+    },
+    {
+      "key": "0.5.0.0.0.0.0.0",
+      "id": "MAT-CU-F",
+      "parent": "NX-600-05",
+      "level": 7,
+      "qty": 0.02,
+      "cumulative": 0.96
+    },
+    {
+      "key": "0.5.0.1",
+      "id": "NX-600-B4",
+      "parent": "NX-600-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.5.0.2",
+      "id": "NX-600-B5",
+      "parent": "NX-600-01",
+      "level": 3,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.5.1",
+      "id": "NX-600-B1",
+      "parent": "NX-600",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.5.2",
+      "id": "NX-600-B2",
+      "parent": "NX-600",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.5.3",
+      "id": "NX-600-B3",
+      "parent": "NX-600",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.6",
+      "id": "NX-700",
+      "parent": "NX-000",
+      "level": 1,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.6.0",
+      "id": "NX-700-01",
+      "parent": "NX-700",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.6.0.0",
+      "id": "NX-700-02",
+      "parent": "NX-700-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.6.0.0.0",
+      "id": "NX-700-03",
+      "parent": "NX-700-02",
+      "level": 4,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.6.0.0.0.0",
+      "id": "NX-700-04",
+      "parent": "NX-700-03",
+      "level": 5,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.6.0.0.0.0.0",
+      "id": "NX-700-05",
+      "parent": "NX-700-04",
+      "level": 6,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.6.0.0.0.0.0.0",
+      "id": "MAT-CU-F",
+      "parent": "NX-700-05",
+      "level": 7,
+      "qty": 0.02,
+      "cumulative": 0.02
+    },
+    {
+      "key": "0.6.0.1",
+      "id": "NX-700-B4",
+      "parent": "NX-700-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.6.0.2",
+      "id": "NX-700-B5",
+      "parent": "NX-700-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.6.0.3",
+      "id": "NX-700-B6",
+      "parent": "NX-700-01",
+      "level": 3,
+      "qty": 4,
+      "cumulative": 4
+    },
+    {
+      "key": "0.6.1",
+      "id": "NX-700-B1",
+      "parent": "NX-700",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.6.2",
+      "id": "NX-700-B2",
+      "parent": "NX-700",
+      "level": 2,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.6.3",
+      "id": "NX-700-B3",
+      "parent": "NX-700",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.7",
+      "id": "NX-800",
+      "parent": "NX-000",
+      "level": 1,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.7.0",
+      "id": "NX-800-01",
+      "parent": "NX-800",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.7.0.0",
+      "id": "NX-800-02",
+      "parent": "NX-800-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.7.0.0.0",
+      "id": "NX-800-03",
+      "parent": "NX-800-02",
+      "level": 4,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.7.0.0.0.0",
+      "id": "NX-800-04",
+      "parent": "NX-800-03",
+      "level": 5,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.7.0.0.0.0.0",
+      "id": "NX-800-05",
+      "parent": "NX-800-04",
+      "level": 6,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.7.0.0.0.0.0.0",
+      "id": "NX-800-06",
+      "parent": "NX-800-05",
+      "level": 7,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.7.0.1",
+      "id": "NX-800-B4",
+      "parent": "NX-800-01",
+      "level": 3,
+      "qty": 24,
+      "cumulative": 24
+    },
+    {
+      "key": "0.7.1",
+      "id": "NX-800-B1",
+      "parent": "NX-800",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.7.2",
+      "id": "NX-800-B2",
+      "parent": "NX-800",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.7.3",
+      "id": "NX-800-B3",
+      "parent": "NX-800",
+      "level": 2,
+      "qty": 4,
+      "cumulative": 4
+    },
+    {
+      "key": "0.8",
+      "id": "NX-900",
+      "parent": "NX-000",
+      "level": 1,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.8.0",
+      "id": "NX-900-01",
+      "parent": "NX-900",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.8.0.0",
+      "id": "NX-900-02",
+      "parent": "NX-900-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.8.0.0.0",
+      "id": "NX-900-03",
+      "parent": "NX-900-02",
+      "level": 4,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.8.0.0.0.0",
+      "id": "NX-900-04",
+      "parent": "NX-900-03",
+      "level": 5,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.8.0.0.0.0.0",
+      "id": "NX-900-05",
+      "parent": "NX-900-04",
+      "level": 6,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.8.0.0.0.0.0.0",
+      "id": "MAT-CU-W",
+      "parent": "NX-900-05",
+      "level": 7,
+      "qty": 3,
+      "cumulative": 3
+    },
+    {
+      "key": "0.8.0.1",
+      "id": "NX-900-B4",
+      "parent": "NX-900-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.8.1",
+      "id": "NX-900-B1",
+      "parent": "NX-900",
+      "level": 2,
+      "qty": 3,
+      "cumulative": 3
+    },
+    {
+      "key": "0.8.2",
+      "id": "NX-900-B2",
+      "parent": "NX-900",
+      "level": 2,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.8.3",
+      "id": "NX-900-B3",
+      "parent": "NX-900",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.9",
+      "id": "NX-1000",
+      "parent": "NX-000",
+      "level": 1,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.9.0",
+      "id": "NX-1000-01",
+      "parent": "NX-1000",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.9.0.0",
+      "id": "NX-1000-02",
+      "parent": "NX-1000-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.9.0.0.0",
+      "id": "NX-1000-03",
+      "parent": "NX-1000-02",
+      "level": 4,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.9.0.0.0.0",
+      "id": "NX-1000-04",
+      "parent": "NX-1000-03",
+      "level": 5,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.9.0.0.0.0.0",
+      "id": "NX-1000-05",
+      "parent": "NX-1000-04",
+      "level": 6,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.9.0.0.0.0.0.0",
+      "id": "NX-1000-06",
+      "parent": "NX-1000-05",
+      "level": 7,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.9.0.1",
+      "id": "NX-1000-B4",
+      "parent": "NX-1000-01",
+      "level": 3,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.9.1",
+      "id": "NX-1000-B1",
+      "parent": "NX-1000",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    },
+    {
+      "key": "0.9.2",
+      "id": "NX-1000-B2",
+      "parent": "NX-1000",
+      "level": 2,
+      "qty": 2,
+      "cumulative": 2
+    },
+    {
+      "key": "0.9.3",
+      "id": "NX-1000-B3",
+      "parent": "NX-1000",
+      "level": 2,
+      "qty": 1,
+      "cumulative": 1
+    }
+  ],
+  "validation": [
+    {
+      "system": "NOM-01",
+      "articles": 14,
+      "branches": 13,
+      "depth": 7,
+      "valid": true
+    },
+    {
+      "system": "NOM-02",
+      "articles": 13,
+      "branches": 12,
+      "depth": 7,
+      "valid": true
+    },
+    {
+      "system": "NOM-03",
+      "articles": 14,
+      "branches": 13,
+      "depth": 7,
+      "valid": true
+    },
+    {
+      "system": "NOM-04",
+      "articles": 15,
+      "branches": 14,
+      "depth": 7,
+      "valid": true
+    },
+    {
+      "system": "NOM-05",
+      "articles": 13,
+      "branches": 12,
+      "depth": 7,
+      "valid": true
+    },
+    {
+      "system": "NOM-06",
+      "articles": 13,
+      "branches": 12,
+      "depth": 7,
+      "valid": true
+    },
+    {
+      "system": "NOM-07",
+      "articles": 14,
+      "branches": 13,
+      "depth": 7,
+      "valid": true
+    },
+    {
+      "system": "NOM-08",
+      "articles": 12,
+      "branches": 11,
+      "depth": 7,
+      "valid": true
+    },
+    {
+      "system": "NOM-09",
+      "articles": 12,
+      "branches": 11,
+      "depth": 7,
+      "valid": true
+    },
+    {
+      "system": "NOM-10",
+      "articles": 12,
+      "branches": 11,
+      "depth": 7,
+      "valid": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+ÉPISODE 1 — La naissance
+
+Tout commence par une idée. Donner une forme humaine à une intelligence. NEXUS Robotics est une entreprise fictive tunisienne. Son prototype pédagogique, NEXUS X1, mesure un mètre soixante-quinze pour soixante-cinq kilogrammes. Son autonomie cible est de huit heures. Mais une ambition technique ne suffit pas. Comment planifier, coordonner et optimiser sa fabrication grâce aux méthodes MRP, OPT et à un ERP intégré ? La réponse commence dans l’organisation du système de production.
+
+ÉPISODE 2 — L’anatomie d’une machine
+
+Sous cette enveloppe de métal se trouve une architecture. La nomenclature décompose le produit fini en sous-ensembles, pièces et matières, avec leurs coefficients. Deux bras, deux mains, dix doigts, deux jambes. Chaque lien porte une quantité ; chaque chemin détermine un besoin cumulé. Une nomenclature d’étude décrit aussi l’intérieur des ensembles achetés. La nomenclature de fabrication s’arrête à leur frontière : acheter une cellule ne signifie pas fabriquer ses constituants. La rigueur de ces données conditionne celle du calcul des besoins.
+
+ÉPISODE 3 — De la matière à la machine
+
+Un processus transforme des entrées mesurables en sorties vérifiables en mobilisant des moyens humains, matériels et informationnels. Dans notre atelier, la commande déclenche la planification. Les achats approvisionnent les composants ; la réception vérifie les quantités. La fabrication mécanique et l’assemblage électronique préparent l’intégration finale. Le logiciel est configuré, puis la qualité autorise le stockage et la livraison. Les processus opérationnels sont soutenus par la maintenance, les méthodes et les ressources humaines. Quantité, qualité, délais, lieux et coûts guident les décisions.
+
+ÉPISODE 4 — L’équation industrielle
+
+Une commande de cinquante robots est un besoin indépendant. Les besoins en composants en dépendent. Le programme directeur de production date la demande. Le MRP calcule les besoins bruts, retranche les disponibilités et les réceptions programmées, puis tient compte du stock de sécurité. Les ordres sont décalés selon les délais. Les enfants sont requis au lancement de leur parent, pas à la livraison du robot. Pour les seuls coudes, cinquante robots nécessitent mille cinq cents mètres de cuivre. Deux cents mètres en stock et cent mètres attendus ramènent le besoin net à mille deux cents mètres, sans stock intermédiaire.
+
+ÉPISODE 5 — Le maillon faible
+
+Tous les postes ne donnent pas le rythme. Avec six robots par jour, l’assemblage final limite un atelier capable de davantage aux autres étapes. L’OPT équilibre les flux et non les capacités. Saturer un poste non goulot risque de produire des encours. Une heure perdue au goulot est perdue pour le système. Lorsque l’assemblage final atteint neuf robots par jour, le contrôle qualité devient la contrainte à huit. MRP planifie les besoins ; OPT éclaire leur faisabilité en capacité. Notre modèle simplifié exclut les délais de démarrage et les aléas.
+
+ÉPISODE 6 — Le cerveau invisible
+
+La vente enregistre une commande une seule fois. La production la retrouve immédiatement. Les achats reçoivent les manquants calculés par le MRP ; le magasin constate les réceptions. Comptabilité et finance suivent les engagements. La qualité autorise la mise en stock du produit fini. Le PGI relie des modules paramétrables à une base de données commune. Les ressources humaines rendent visibles les compétences requises. Ce démonstrateur pédagogique illustre cette intégration sans prétendre remplacer un ERP commercial.
+
+ÉPISODE 7 — L’éveil
+
+Une machine intelligente ne naît pas uniquement de l’intelligence artificielle. Elle naît de la coordination de centaines de composants, de ressources, de décisions et de processus. Derrière chaque innovation se trouve une organisation capable de transformer la complexité en performance. C’est précisément le rôle d’un ERP.
