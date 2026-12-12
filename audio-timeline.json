@@ -1,0 +1,505 @@
+{
+  "intro": [
+    {
+      "scene": 0,
+      "start": 0.0,
+      "end": 6.0
+    },
+    {
+      "scene": 1,
+      "start": 6.0,
+      "end": 12.0
+    },
+    {
+      "scene": 2,
+      "start": 12.0,
+      "end": 18.0
+    },
+    {
+      "scene": 3,
+      "start": 18.0,
+      "end": 24.0
+    },
+    {
+      "scene": 4,
+      "start": 24.0,
+      "end": 30.0
+    }
+  ],
+  "chapters": [
+    {
+      "index": 0,
+      "start": 30.0,
+      "end": 77.5869387755102
+    },
+    {
+      "index": 1,
+      "start": 77.5869387755102,
+      "end": 126.03936507936508
+    },
+    {
+      "index": 2,
+      "start": 126.03936507936508,
+      "end": 179.1748299319728
+    },
+    {
+      "index": 3,
+      "start": 179.1748299319728,
+      "end": 233.978820861678
+    },
+    {
+      "index": 4,
+      "start": 233.978820861678,
+      "end": 285.3581405895692
+    },
+    {
+      "index": 5,
+      "start": 285.3581405895692,
+      "end": 333.615283446712
+    },
+    {
+      "index": 6,
+      "start": 333.615283446712,
+      "end": 363.5432199546485
+    }
+  ],
+  "cues": [
+    {
+      "chapter": -1,
+      "scene": 0,
+      "start": 0.0,
+      "end": 4.052335600907029,
+      "text": "Et si l’intelligence pouvait prendre une forme humaine ?"
+    },
+    {
+      "chapter": -1,
+      "scene": 1,
+      "start": 6.0,
+      "end": 8.530839002267573,
+      "text": "Tout commence par une idée."
+    },
+    {
+      "chapter": -1,
+      "scene": 2,
+      "start": 12.0,
+      "end": 14.57437641723356,
+      "text": "Des centaines de composants."
+    },
+    {
+      "chapter": -1,
+      "scene": 3,
+      "start": 18.0,
+      "end": 22.83342403628118,
+      "text": "Des milliers d’opérations. Un seul objectif."
+    },
+    {
+      "chapter": -1,
+      "scene": 4,
+      "start": 24.0,
+      "end": 29.152925170068027,
+      "text": "NEXUS X1. La naissance d’une intelligence."
+    },
+    {
+      "chapter": 0,
+      "scene": 0,
+      "start": 30.0,
+      "end": 33.69891156462585,
+      "text": "Épisode 1. La naissance."
+    },
+    {
+      "chapter": 0,
+      "scene": 1,
+      "start": 33.99891156462585,
+      "end": 36.529750566893426,
+      "text": "Tout commence par une idée."
+    },
+    {
+      "chapter": 0,
+      "scene": 2,
+      "start": 36.82975056689342,
+      "end": 40.43092970521542,
+      "text": "Donner une forme humaine à une intelligence."
+    },
+    {
+      "chapter": 0,
+      "scene": 3,
+      "start": 40.73092970521542,
+      "end": 45.739546485260774,
+      "text": "NEXUS Robotics est une entreprise fictive tunisienne."
+    },
+    {
+      "chapter": 0,
+      "scene": 4,
+      "start": 46.03954648526077,
+      "end": 54.646848072562356,
+      "text": "Son prototype pédagogique, NEXUS X1, mesure un mètre soixante-quinze pour soixante-cinq kilogrammes."
+    },
+    {
+      "chapter": 0,
+      "scene": 5,
+      "start": 54.94684807256236,
+      "end": 58.298639455782315,
+      "text": "Son autonomie cible est de huit heures."
+    },
+    {
+      "chapter": 0,
+      "scene": 6,
+      "start": 58.59863945578231,
+      "end": 62.088027210884356,
+      "text": "Mais une ambition technique ne suffit pas."
+    },
+    {
+      "chapter": 0,
+      "scene": 7,
+      "start": 62.38802721088435,
+      "end": 71.80340136054421,
+      "text": "Comment planifier, coordonner et optimiser sa fabrication grâce aux méthodes MRP, OPT et à un ERP intégré ?"
+    },
+    {
+      "chapter": 0,
+      "scene": 8,
+      "start": 72.10340136054421,
+      "end": 77.28693877551021,
+      "text": "La réponse commence dans l’organisation du système de production."
+    },
+    {
+      "chapter": 1,
+      "scene": 0,
+      "start": 77.5869387755102,
+      "end": 82.25083900226757,
+      "text": "Épisode 2. L’anatomie d’une machine."
+    },
+    {
+      "chapter": 1,
+      "scene": 1,
+      "start": 82.55083900226758,
+      "end": 87.0031746031746,
+      "text": "Sous cette enveloppe de métal se trouve une architecture."
+    },
+    {
+      "chapter": 1,
+      "scene": 2,
+      "start": 87.3031746031746,
+      "end": 95.37192743764173,
+      "text": "La nomenclature décompose le produit fini en sous-ensembles, pièces et matières, avec leurs coefficients."
+    },
+    {
+      "chapter": 1,
+      "scene": 3,
+      "start": 95.67192743764173,
+      "end": 99.77365079365079,
+      "text": "Deux bras, deux mains, dix doigts, deux jambes."
+    },
+    {
+      "chapter": 1,
+      "scene": 4,
+      "start": 100.0736507936508,
+      "end": 105.7162358276644,
+      "text": "Chaque lien porte une quantité ; chaque chemin détermine un besoin cumulé."
+    },
+    {
+      "chapter": 1,
+      "scene": 5,
+      "start": 106.0162358276644,
+      "end": 111.48566893424037,
+      "text": "Une nomenclature d’étude décrit aussi l’intérieur des ensembles achetés."
+    },
+    {
+      "chapter": 1,
+      "scene": 6,
+      "start": 111.78566893424036,
+      "end": 120.50775510204082,
+      "text": "La nomenclature de fabrication s’arrête à leur frontière : acheter une cellule ne signifie pas fabriquer ses constituants."
+    },
+    {
+      "chapter": 1,
+      "scene": 7,
+      "start": 120.80775510204082,
+      "end": 125.73936507936509,
+      "text": "La rigueur de ces données conditionne celle du calcul des besoins."
+    },
+    {
+      "chapter": 2,
+      "scene": 0,
+      "start": 126.03936507936508,
+      "end": 131.03827664399094,
+      "text": "Épisode 3. De la matière à la machine."
+    },
+    {
+      "chapter": 2,
+      "scene": 1,
+      "start": 131.33827664399092,
+      "end": 140.96462585034013,
+      "text": "Un processus transforme des entrées mesurables en sorties vérifiables en mobilisant des moyens humains, matériels et informationnels."
+    },
+    {
+      "chapter": 2,
+      "scene": 2,
+      "start": 141.26462585034014,
+      "end": 146.18802721088434,
+      "text": "Dans notre atelier, la commande déclenche la planification."
+    },
+    {
+      "chapter": 2,
+      "scene": 3,
+      "start": 146.48802721088435,
+      "end": 152.42467120181405,
+      "text": "Les achats approvisionnent les composants ; la réception vérifie les quantités."
+    },
+    {
+      "chapter": 2,
+      "scene": 4,
+      "start": 152.72467120181406,
+      "end": 159.1021768707483,
+      "text": "La fabrication mécanique et l’assemblage électronique préparent l’intégration finale."
+    },
+    {
+      "chapter": 2,
+      "scene": 5,
+      "start": 159.4021768707483,
+      "end": 165.71120181405897,
+      "text": "Le logiciel est configuré, puis la qualité autorise le stockage et la livraison."
+    },
+    {
+      "chapter": 2,
+      "scene": 6,
+      "start": 166.01120181405895,
+      "end": 173.0449433106576,
+      "text": "Les processus opérationnels sont soutenus par la maintenance, les méthodes et les ressources humaines."
+    },
+    {
+      "chapter": 2,
+      "scene": 7,
+      "start": 173.34494331065758,
+      "end": 178.87482993197278,
+      "text": "Quantité, qualité, délais, lieux et coûts guident les décisions."
+    },
+    {
+      "chapter": 3,
+      "scene": 0,
+      "start": 179.1748299319728,
+      "end": 184.36380952380952,
+      "text": "Épisode 4. L’équation industrielle."
+    },
+    {
+      "chapter": 3,
+      "scene": 1,
+      "start": 184.66380952380953,
+      "end": 189.1688888888889,
+      "text": "Une commande de cinquante robots est un besoin indépendant."
+    },
+    {
+      "chapter": 3,
+      "scene": 2,
+      "start": 189.4688888888889,
+      "end": 192.97655328798186,
+      "text": "Les besoins en composants en dépendent."
+    },
+    {
+      "chapter": 3,
+      "scene": 3,
+      "start": 193.27655328798187,
+      "end": 197.82521541950112,
+      "text": "Le programme directeur de production date la demande."
+    },
+    {
+      "chapter": 3,
+      "scene": 4,
+      "start": 198.12521541950113,
+      "end": 208.58054421768708,
+      "text": "Le MRP calcule les besoins bruts, retranche les disponibilités et les réceptions programmées, puis tient compte du stock de sécurité."
+    },
+    {
+      "chapter": 3,
+      "scene": 5,
+      "start": 208.8805442176871,
+      "end": 212.30113378684808,
+      "text": "Les ordres sont décalés selon les délais."
+    },
+    {
+      "chapter": 3,
+      "scene": 6,
+      "start": 212.60113378684807,
+      "end": 218.40167800453514,
+      "text": "Les enfants sont requis au lancement de leur parent, pas à la livraison du robot."
+    },
+    {
+      "chapter": 3,
+      "scene": 7,
+      "start": 218.70167800453515,
+      "end": 224.90321995464853,
+      "text": "Pour les seuls coudes, cinquante robots nécessitent mille cinq cents mètres de cuivre."
+    },
+    {
+      "chapter": 3,
+      "scene": 8,
+      "start": 225.20321995464852,
+      "end": 233.678820861678,
+      "text": "Deux cents mètres en stock et cent mètres attendus ramènent le besoin net à mille deux cents mètres, sans stock intermédiaire."
+    },
+    {
+      "chapter": 4,
+      "scene": 0,
+      "start": 233.978820861678,
+      "end": 238.63310657596372,
+      "text": "Épisode 5. Le maillon faible."
+    },
+    {
+      "chapter": 4,
+      "scene": 1,
+      "start": 238.9331065759637,
+      "end": 242.05433106575964,
+      "text": "Tous les postes ne donnent pas le rythme."
+    },
+    {
+      "chapter": 4,
+      "scene": 2,
+      "start": 242.35433106575962,
+      "end": 250.23083900226757,
+      "text": "Avec six robots par jour, l’assemblage final limite un atelier capable de davantage aux autres étapes."
+    },
+    {
+      "chapter": 4,
+      "scene": 3,
+      "start": 250.53083900226758,
+      "end": 254.88748299319727,
+      "text": "L’OPT équilibre les flux et non les capacités."
+    },
+    {
+      "chapter": 4,
+      "scene": 4,
+      "start": 255.18748299319728,
+      "end": 260.04009070294785,
+      "text": "Saturer un poste non goulot risque de produire des encours."
+    },
+    {
+      "chapter": 4,
+      "scene": 5,
+      "start": 260.34009070294786,
+      "end": 264.55396825396826,
+      "text": "Une heure perdue au goulot est perdue pour le système."
+    },
+    {
+      "chapter": 4,
+      "scene": 6,
+      "start": 264.8539682539683,
+      "end": 272.5842630385487,
+      "text": "Lorsque l’assemblage final atteint neuf robots par jour, le contrôle qualité devient la contrainte à huit."
+    },
+    {
+      "chapter": 4,
+      "scene": 7,
+      "start": 272.88426303854874,
+      "end": 279.43895691609976,
+      "text": "MRP planifie les besoins ; OPT éclaire leur faisabilité en capacité."
+    },
+    {
+      "chapter": 4,
+      "scene": 8,
+      "start": 279.73895691609977,
+      "end": 285.0581405895692,
+      "text": "Notre modèle simplifié exclut les délais de démarrage et les aléas."
+    },
+    {
+      "chapter": 5,
+      "scene": 0,
+      "start": 285.3581405895692,
+      "end": 290.1657596371882,
+      "text": "Épisode 6. Le cerveau invisible."
+    },
+    {
+      "chapter": 5,
+      "scene": 1,
+      "start": 290.4657596371882,
+      "end": 294.2554648526077,
+      "text": "La vente enregistre une commande une seule fois."
+    },
+    {
+      "chapter": 5,
+      "scene": 2,
+      "start": 294.5554648526077,
+      "end": 298.0800453514739,
+      "text": "La production la retrouve immédiatement."
+    },
+    {
+      "chapter": 5,
+      "scene": 3,
+      "start": 298.38004535147394,
+      "end": 305.46920634920633,
+      "text": "Les achats reçoivent les manquants calculés par le MRP ; le magasin constate les réceptions."
+    },
+    {
+      "chapter": 5,
+      "scene": 4,
+      "start": 305.76920634920634,
+      "end": 309.7503854875283,
+      "text": "Comptabilité et finance suivent les engagements."
+    },
+    {
+      "chapter": 5,
+      "scene": 5,
+      "start": 310.05038548752833,
+      "end": 314.574693877551,
+      "text": "La qualité autorise la mise en stock du produit fini."
+    },
+    {
+      "chapter": 5,
+      "scene": 6,
+      "start": 314.874693877551,
+      "end": 320.3547392290249,
+      "text": "Le PGI relie des modules paramétrables à une base de données commune."
+    },
+    {
+      "chapter": 5,
+      "scene": 7,
+      "start": 320.6547392290249,
+      "end": 325.3239909297052,
+      "text": "Les ressources humaines rendent visibles les compétences requises."
+    },
+    {
+      "chapter": 5,
+      "scene": 8,
+      "start": 325.6239909297052,
+      "end": 333.31528344671204,
+      "text": "Ce démonstrateur pédagogique illustre cette intégration sans prétendre remplacer un ERP commercial."
+    },
+    {
+      "chapter": 6,
+      "scene": 0,
+      "start": 333.615283446712,
+      "end": 337.5589115646259,
+      "text": "Épisode 7. L’éveil."
+    },
+    {
+      "chapter": 6,
+      "scene": 1,
+      "start": 337.8589115646258,
+      "end": 343.52539682539685,
+      "text": "Une machine intelligente ne naît pas uniquement de l’intelligence artificielle."
+    },
+    {
+      "chapter": 6,
+      "scene": 2,
+      "start": 343.8253968253968,
+      "end": 351.52231292517007,
+      "text": "Elle naît de la coordination de centaines de composants, de ressources, de décisions et de processus."
+    },
+    {
+      "chapter": 6,
+      "scene": 3,
+      "start": 351.8223129251701,
+      "end": 359.73233560090705,
+      "text": "Derrière chaque innovation se trouve une organisation capable de transformer la complexité en performance."
+    },
+    {
+      "chapter": 6,
+      "scene": 4,
+      "start": 360.032335600907,
+      "end": 363.2432199546485,
+      "text": "C’est précisément le rôle d’un ERP."
+    }
+  ],
+  "duration": 363.5432199546485,
+  "introDuration": 30.0,
+  "voice": "Microsoft Hortense Desktop — French, synthèse locale"
+}
